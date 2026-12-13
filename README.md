@@ -130,7 +130,7 @@ http://127.0.0.1:8000/login
 
 ## To Login:
 
-### 👤 User & 🔐 Admin
+### User & Admin
 
 - 1- Sign Up
 - 2- Sign In
